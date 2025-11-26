@@ -1,0 +1,11 @@
+[project]
+name = "paperread"
+version = "0.1.0"
+description = "AI Agent Paper Reading Bot"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.25.0",
+]
+
+[project.scripts]
+paperread = "main:cli"
